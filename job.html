@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application</title>
+    
+</head>
+<body>
+    
+    <!-- header -->
+     <header>
+       <marquee> <h1>Job Application Form</h1></marquee>
+     </header>
+     <!-- Form -->
+      <main>
+        <form>
+            <fieldset>
+                
+                <!-- Personal Information -->
+                 <legend>Personal Information</legend>
+                 <label for="name">Name:</label>
+                 <input type="text" id="name" placeholder="John Doe" required>
+                 <br><br>
+
+                 <label for="Email">Email:</label>
+                 <input type="Email" id="Email" placeholder="abc@gmail.com" required>
+                 <br><br>
+
+                 <label for="telephone">Phone Number:</label>
+                 <input type="tel" id="telephone" placeholder="6351539419" required>
+                 <br><br>
+
+                 <label for="dob">DOB:</label>
+                 <input type="date" id="dob" required>
+                 <br><br>
+                 
+                <input type="submit" />
+                
+            </fieldset>
+            <br>
+            <!-- Gender Infromation -->
+             <fieldset>
+                <legend>Gender Information</legend>
+                <style>color:red</style>
+                <label for="Female">Female</label>
+                <input type="radio"id="Female" name="Gender">
+                
+
+                <label for="Male">Male</label>
+                <input type="radio"id="Male" name="Gender">
+                
+                
+                <label for="Other">Other</label>
+                <input type="radio"id="Other" name="Gender">
+               
+             </fieldset>
+              <br>
+              <!-- Skills -->
+               <fieldset>
+                <legend>Skills</legend>
+                <label for="MERN">MERN</label>
+                <input type="checkbox" id="MERN">
+                <br>
+                <label for="AI_developer">AI Developer</label>
+                <input type="checkbox" id="AI_developer">
+                <br>
+                <label for="Data_Analyst">Data Analyst</label>
+                <input type="checkbox" id="Data_Analyst">
+                <br>
+                
+                <label for="Cloud_Engineer">Cloud Engineer</label>
+                <input type="checkbox" id="Cloud_Engineer">
+                <br>
+               </fieldset>
+               <br>
+               <!-- Additional Information -->
+                <fieldset>
+                    <legend>Additional Information</legend>
+                    <!-- Experience -->
+                     <label for="Experience">Years Of Experience:</label>
+                     <select id="Experience">
+                        <option disabled selected>Select Year</option>
+                        <option>Fresher</option>
+                        <option>1 Year</option>
+                        <option>2 Year</option>
+                        <option>3+ Year</option>
+                     </select>
+                    <br>
+
+                     <!-- Location -->
+                      <label for="Location">Preffered Location:</label>
+                      <select id="Location">
+                        <option disabled selected>Select Location</option>
+                        <option value="vd">Vadodara</option>
+                        <option value="ad">Ahemdabad</option>
+                        <option value="bg">Bangalore</option>
+                        <option value="hyd">Hyderabad</option>
+                      </select>
+                      <br>
+
+                      <!-- Upload Resume -->
+                       <label for="resume">Upload Resume:</label>
+                       <input type="file"  id="resume" maxlength="10MB" accept=".pdf,.html">
+                </fieldset>
+            
+                <!-- Submit Button -->
+                 <button type="Submit">Submit</button>
+                 <button type="Reset">Reset</button>
+        </form>
+      </main>
+</body>
+</html>

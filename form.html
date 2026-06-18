@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <!-- heading  -->
+     <h1><center><u>STUDENT REGISTRATION FORM </u></center></h1>
+    <form>
+        <!-- Personal Information -->
+         <fieldset>
+            <legend>Personal Information</legend>
+        <label >
+           Full Name:
+            <input type="text"placeholder="Enter Name" required> 
+        </label>
+        <br>
+        <br>
+
+        <label for="Email">Email:
+            <input type="Email" placeholder="example@gmail.com" id="Email" required> 
+        </label>
+        <br>
+        <br>
+
+        <label for="Password"> Password:
+            <input type="Password"placeholder="*******" id="Password" required>
+        </label>
+        <br>
+        <br>
+
+        <label for="Number"> Phone Number:
+            <input type="tel" placeholder="7986451570" id="Number" required> 
+        </label>
+        <br>
+        <br>
+
+        <label for="DOB"> DOB:
+            <input type="date" placeholder="date" id="DOB" required> 
+        </label>
+        <br>
+        <br>
+        </fieldset>
+        <!-- Gender Information-->
+        <fieldset>
+            <legend>Gender Information</legend>
+
+            <label for="male">Male
+            <input type="radio" name="Gender" id="male">
+        </label>
+        <br>
+
+        <label for="Female">Female
+            <input type="radio" name="Gender" id="Female">
+        </label>
+        <br>
+
+         <label for="Other">Other
+            <input type="radio" name="Gender" id="Other">
+        </label>
+        
+        </fieldset>
+        <br>
+        <!-- Course Information -->
+         <fieldset>
+            <legend>Course Information</legend>
+            <label for="Course">Course
+
+        <select name="Course" id="Course">
+            <option value="MERN">MERN</option>
+            <option value="AI">AI</option>
+            <option value="CS">CS</option>
+            </label>
+        </select>
+        <br>
+        </fieldset>
+        
+    </form>
+</body>
+</html>
